@@ -1,0 +1,107 @@
+/* ==========================================================================
+   传说藏石 · Bespoke Design Tokens
+   Archetype: Lingnan Private Stone Viewing Room × Oriental Stone Archival Folio
+   Default Mode ("ink"): Dark Velvet Exhibition Stage + Warm High-Contrast Paper Specs
+   Alternate Mode ("paper"): Full Daylight Warm Rice-Paper Reading Mode
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces */
+  --bg-page: #F5F1E8;           /* Warm rice-paper reading canvas */
+  --bg-paper: #FAF7F0;          /* Elevated paper surface */
+  --bg-paper-subtle: #EDE7DA;   /* Gentle paper contrast strip */
+  --bg-gallery: #141311;        /* Dark velvet exhibition stage for yellow wax stones */
+  --bg-gallery-elev: #1F1D1A;   /* Elevated dark stone stage controls */
+  --bg-header: rgba(20, 19, 17, 0.96);
+  --bg-bar: rgba(250, 247, 240, 0.97);
+
+  /* Ink & Contrast (WCAG AAA focused for 45-65yo mobile readers) */
+  --ink-primary: #1B1916;       /* Pine-soot ink (>13:1 on paper) */
+  --ink-secondary: #534D45;     /* Warm charcoal-stone (>7:1 on paper, never pale gray) */
+  --ink-muted: #6C655B;         /* Metadata captions (>5.2:1 on paper) */
+  --ink-on-dark: #F4EFE6;       /* Warm moonlight on velvet black */
+  --ink-on-dark-sub: #C8C0B2;   /* Warm stone-gray on dark (>9:1) */
+
+  /* Domain Accents (Restrained & Meaningful) */
+  --accent-seal: #A8342A;       /* Cinnabar stamp red (Seals, Sold stamp, Primary CTA) */
+  --accent-seal-hover: #8D2820;
+  --accent-amber: #9E733B;      /* Wax-stone honey amber on paper */
+  --accent-amber-bright: #D4A96A; /* Honey-gold highlight on velvet black */
+  --accent-jade: #245B4B;       /* Trust jade green (Available, WeChat verified) */
+  --accent-jade-bg: #E6F0EC;
+
+  /* Hairlines & Borders (Anti-Box-Soup: prefer 1px directional dividers) */
+  --line-paper: rgba(27, 25, 22, 0.13);
+  --line-paper-strong: rgba(27, 25, 22, 0.22);
+  --line-dark: rgba(244, 239, 230, 0.14);
+  --line-dark-strong: rgba(212, 169, 106, 0.35);
+
+  /* Typography */
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+
+  /* Sizing & Rhythm */
+  --max-width: 1120px;
+  --tap-min: 48px;
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --shadow-modal: 0 24px 64px rgba(10, 9, 8, 0.45);
+  --shadow-bar: 0 -4px 20px rgba(20, 19, 17, 0.08);
+}
+
+/* Daylight Full-Paper Mode (for bright outdoor readability) */
+html[data-theme="paper"] {
+  --bg-header: rgba(245, 241, 232, 0.97);
+  --bg-page: #F7F4EC;
+  --bg-paper: #FFFFFF;
+  --bg-paper-subtle: #EFEAE0;
+}
+
+/* Explicit dark exhibition surfaces stay deep velvet even in paper mode
+   so yellow wax stones ALWAYS retain rich contrast & waxy luster */
+html[data-theme="paper"] .site-header {
+  background: var(--bg-header);
+  color: var(--ink-primary);
+  border-bottom: 1px solid var(--line-paper);
+}
+html[data-theme="paper"] .site-header .nav-link,
+html[data-theme="paper"] .site-header .theme-btn {
+  color: var(--ink-secondary);
+}
+html[data-theme="paper"] .site-header .nav-link.is-active {
+  color: var(--ink-primary);
+  border-bottom-color: var(--accent-seal);
+}
+html[data-theme="paper"] .site-header .theme-btn {
+  border-color: var(--line-paper-strong);
+  background: var(--bg-paper);
+  color: var(--ink-primary);
+}
+html[data-theme="paper"] .site-brand-sub {
+  color: var(--ink-secondary);
+}
+html[data-theme="paper"] .hero-stage {
+  background: var(--bg-paper);
+  color: var(--ink-primary);
+  border-bottom: 1px solid var(--line-paper);
+}
+html[data-theme="paper"] .hero-eyebrow,
+html[data-theme="paper"] .hero-tagline,
+html[data-theme="paper"] .hero-specs,
+html[data-theme="paper"] .hero-price-label {
+  color: var(--ink-secondary);
+}
+html[data-theme="paper"] .hero-specs {
+  border-color: var(--line-paper);
+}
+html[data-theme="paper"] .hero-price-num {
+  color: var(--accent-seal);
+}
+html[data-theme="paper"] .hero-price-note {
+  color: var(--ink-muted);
+}
+html[data-theme="paper"] .hero-media-frame {
+  border: 1px solid var(--line-paper);
+  box-shadow: 0 10px 26px rgba(27, 25, 22, 0.14);
+}

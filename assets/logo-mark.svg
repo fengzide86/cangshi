@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="传说藏石篆印">
+  <defs>
+    <linearGradient id="sealRed" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B6352A"/>
+      <stop offset="55%" stop-color="#A12B22"/>
+      <stop offset="100%" stop-color="#872018"/>
+    </linearGradient>
+  </defs>
+  <!-- Hand-cut Shoushan cinnabar stone seal body -->
+  <rect x="3.5" y="3.5" width="57" height="57" rx="9" fill="url(#sealRed)"/>
+  <!-- Classical antique Jinshi inset hairline -->
+  <rect x="8" y="8" width="48" height="48" rx="6" stroke="#FAF3E6" stroke-width="1.25" stroke-opacity="0.34"/>
+  <!-- Bespoke Xiaozhuan (小篆) sculpted 「石」 glyph in warm Xuan ivory -->
+  <path d="M15.5 17.5 H48.5" stroke="#FAF5EA" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M23.5 18 V33.5 C23.5 41.2 20.6 45.8 16.0 48.2" stroke="#FAF5EA" stroke-width="4.4" stroke-linecap="round"/>
+  <rect x="29.6" y="27.4" width="17.2" height="18.4" rx="4.2" stroke="#FAF5EA" stroke-width="4.3"/>
+</svg>
